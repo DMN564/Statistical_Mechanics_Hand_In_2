@@ -14,17 +14,11 @@ H = np.array([
 
 m_up = np.array([
     un.ufloat(-0.9921,0.0014), un.ufloat(-0.9919,0.0014),
-
     un.ufloat(-0.9916,0.0014), un.ufloat(-0.9913,0.0015),
-
     un.ufloat(-0.9911,0.0015), un.ufloat(-0.9907,0.0016),
-
     un.ufloat(-0.9903,0.0016), un.ufloat(-0.9899,0.0016),
-
     un.ufloat(-0.9897,0.0017), un.ufloat(-0.9893,0.0017),
-
     un.ufloat(-0.9888,0.0017), un.ufloat(-0.9885,0.0018),
-
     un.ufloat(-0.9880,0.0018), un.ufloat(-0.9875,0.0019),
     un.ufloat(-0.9870,0.0019), un.ufloat(-0.9865,0.0020),
     un.ufloat(0.9870,0.0020), un.ufloat(0.9875,0.0019),
@@ -140,7 +134,6 @@ m_down = np.array([un.ufloat(-0.9921,0.0014),un.ufloat(-0.9918,0.0015),
                    un.ufloat(-0.9889,0.0018),un.ufloat(-0.9885,0.0018),
                    un.ufloat(-0.9881,0.0019),un.ufloat(-0.9875,0.0020),
                    un.ufloat(-0.9870,0.0021), un.ufloat(-0.9865,0.0021),
-
                    un.ufloat(0.9870,0.0019),un.ufloat(0.9876,0.0019),
                    un.ufloat(0.9879,0.0018),un.ufloat(0.9884,0.0018),
                    un.ufloat(0.9889,0.0017),un.ufloat(0.9893,0.0015),
